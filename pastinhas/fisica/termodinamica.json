@@ -1,0 +1,27 @@
+{
+ "chave": "termodinamica",
+ "versao": 1,
+ "hash": "ffad1f28f66e3b6dbd46a5fd0d057d161c39ccd850e9483d20b296acc635eecf",
+ "criado_em": "2026-12-21T06:26:08+0000",
+ "payload": {
+  "pergunta": "termodinamica leis entropia",
+  "fontes": [
+   {
+    "titulo": "Entropia",
+    "trecho": "A entropia, unidade [J/K], é uma grandeza termodinâmica que mede o grau de liberdade molecular de um sistema, e está associado ao seu número de configurações, ou seja, de quantas maneiras as partículas podem se distribuir em níveis energéticos quantizados, incluindo translacionais, vibracionais, rot",
+    "url": "https://pt.wikipedia.org/wiki/Entropia"
+   },
+   {
+    "titulo": "Termodinâmica clássica",
+    "trecho": "Denomina-se Termodinâmica clássica ao ramo da Termodinâmica que surgiu primeiramente com o entendimento progressivo dos conceitos de trabalho, calor, energia e entropia no contexto clássico.",
+    "url": "https://pt.wikipedia.org/wiki/Termodin%C3%A2mica_cl%C3%A1ssica"
+   },
+   {
+    "titulo": "Segunda lei da termodinâmica",
+    "trecho": "A segunda lei da termodinâmica é uma lei física baseada na observação empírica universal sobre interconversões de energia e calor. Uma declaração simples da lei é que o calor sempre flui espontaneamente de regiões mais quentes para mais frias da matéria. Outra declaração é: \"Nem todo calor pode ser ",
+    "url": "https://pt.wikipedia.org/wiki/Segunda_lei_da_termodin%C3%A2mica"
+   }
+  ],
+  "resposta": "A entropia, unidade [J/K], é uma grandeza termodinâmica que mede o grau de liberdade molecular de um sistema, e está associado ao seu número de configurações, ou seja, de quantas maneiras as partículas podem se distribuir em níveis energéticos quantizados, incluindo translacionais, vibracionais, rot"
+ }
+}

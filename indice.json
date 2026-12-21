@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T06:24:54+0000",
+ "atualizado_em": "2026-12-21T06:26:09+0000",
  "fichinhas": {
   "conhecimento-geral/capital-mongolia": {
    "versao": 1,
@@ -29,12 +29,19 @@
    "resposta": "Relatividade geral, também conhecida como teoria da relatividade geral, é uma teoria geométrica da gravitação publicada por Albert Einstein em 1915 e a descrição atual da gravitação na física moderna. É um conjunto de hipóteses que generaliza a relatividade especial e a lei da gr",
    "criado_em": "2026-12-21T06:24:53+0000"
   },
+  "fisica/termodinamica": {
+   "versao": 1,
+   "hash": "ffad1f28f66e3b6dbd46a5fd0d057d161c39ccd850e9483d20b296acc635eecf",
+   "pergunta": "termodinamica leis entropia",
+   "resposta": "A entropia, unidade [J/K], é uma grandeza termodinâmica que mede o grau de liberdade molecular de um sistema, e está associado ao seu número de configurações, ou seja, de quantas maneiras as partículas podem se distribuir em níveis energéticos quantizados, incluindo translacionai",
+   "criado_em": "2026-12-21T06:26:08+0000"
+  },
   "fisica/tunelamento-quantico": {
    "versao": 1,
-   "hash": "cafa5f499b4ed43c1cdf0d42ef082de605f670463e658a0668d1244850153cf3",
-   "pergunta": "o que e tunelamento quantico como funciona e onde e usado",
-   "resposta": "Um computador quântico é um computador real ou teórico que explora fenômenos quânticos como sobreposição e entrelaçamento de maneira essencial. Acredita-se amplamente que um computador quântico poderia realizar alguns cálculos exponencialmente mais rápido do que qualquer computad",
-   "criado_em": "2026-12-21T06:24:52+0000"
+   "hash": "524c52c752d3a06e7dce1651c701c42522a84141d7aab1da2b9fff84c162dafd",
+   "pergunta": "tunelamento quantico efeito tunel barreira de potencial",
+   "resposta": "Tunelamento quântico é um fenômeno da mecânica quântica no qual partículas podem transpor um estado de energia classicamente proibido. Isto é, uma partícula pode escapar de regiões cercadas por barreiras potenciais mesmo se sua energia cinética for menor que a energia potencial d",
+   "criado_em": "2026-12-21T06:26:08+0000"
   },
   "musica/historia-blues": {
    "versao": 1,

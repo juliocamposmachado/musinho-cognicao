@@ -1,0 +1,27 @@
+{
+ "chave": "tunelamento-quantico",
+ "versao": 1,
+ "hash": "524c52c752d3a06e7dce1651c701c42522a84141d7aab1da2b9fff84c162dafd",
+ "criado_em": "2026-12-21T06:26:08+0000",
+ "payload": {
+  "pergunta": "tunelamento quantico efeito tunel barreira de potencial",
+  "fontes": [
+   {
+    "titulo": "Tunelamento quântico",
+    "trecho": "Tunelamento quântico é um fenômeno da mecânica quântica no qual partículas podem transpor um estado de energia classicamente proibido. Isto é, uma partícula pode escapar de regiões cercadas por barreiras potenciais mesmo se sua energia cinética for menor que a energia potencial da barreira. Existem ",
+    "url": "https://pt.wikipedia.org/wiki/Tunelamento_qu%C3%A2ntico"
+   },
+   {
+    "titulo": "Mecânica quântica",
+    "trecho": "A mecânica quântica é a teoria física que obtém sucesso no estudo dos sistemas físicos cujas dimensões são próximas ou abaixo da escala atômica, tais como moléculas, átomos, elétrons, prótons e outras partículas subatômicas, muito embora também possa descrever fenômenos macroscópicos em diversos cas",
+    "url": "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_qu%C3%A2ntica"
+   },
+   {
+    "titulo": "Efeito Josephson",
+    "trecho": "O efeito Josephson é um fenômeno que ocorre quando dois supercondutores são colocados próximos um do outro, com uma barreira ou restrição entre eles. O efeito recebeu esse nome em homenagem ao físico britânico Brian Josephson, que previu em 1962 as relações matemáticas entre a corrente e a tensão at",
+    "url": "https://pt.wikipedia.org/wiki/Efeito_Josephson"
+   }
+  ],
+  "resposta": "Tunelamento quântico é um fenômeno da mecânica quântica no qual partículas podem transpor um estado de energia classicamente proibido. Isto é, uma partícula pode escapar de regiões cercadas por barreiras potenciais mesmo se sua energia cinética for menor que a energia potencial da barreira. Existem "
+ }
+}
