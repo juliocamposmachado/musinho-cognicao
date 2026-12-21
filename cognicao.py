@@ -57,6 +57,27 @@ def espelhar(rec):
                                  headers={"User-Agent": "MusinhoCognicao/1.0"})
     return urllib.request.urlopen(req, timeout=20).read().decode().strip()
 
+
+def atualizar_indice():
+    """Indice publico das fichinhas — o site le daqui (uma leitura, sem polling)."""
+    indice = {}
+    for assunto in sorted(os.listdir(BASE)) if os.path.isdir(BASE) else []:
+        pasta = os.path.join(BASE, assunto)
+        if not os.path.isdir(pasta):
+            continue
+        for arq in sorted(os.listdir(pasta)):
+            if arq.endswith(".json"):
+                rec = json.load(open(os.path.join(pasta, arq)))
+                indice[f"{assunto}/{rec['chave']}"] = {
+                    "versao": rec["versao"], "hash": rec["hash"],
+                    "pergunta": rec["payload"].get("pergunta", ""),
+                    "resposta": rec["payload"].get("resposta", "")[:280],
+                    "criado_em": rec["criado_em"]}
+    caminho = os.path.join(os.path.dirname(BASE), "indice.json")
+    json.dump({"atualizado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "fichinhas": indice},
+              open(caminho, "w"), ensure_ascii=False, indent=1)
+    print(f"[indice] {len(indice)} fichinhas")
+
 def main():
     fila = json.load(open(os.path.join(os.path.dirname(BASE), "fila.json")))
     novos = []
@@ -78,6 +99,7 @@ def main():
             print(f"[espelho] {assunto}/{chave} -> {url}")
         except Exception as e:
             print(f"[espelho falhou] {assunto}/{chave}: {e} (mae local segura)")
+    atualizar_indice()
     print("ciclo de cognicao concluido")
 
 if __name__ == "__main__":

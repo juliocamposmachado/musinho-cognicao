@@ -20,6 +20,6 @@ jobs:
         run: |
           git config user.name "DJ Musinho"
           git config user.email "musinho@radiotatuapefm.local"
-          git add pastinhas
+          git add pastinhas indice.json
           git diff --cached --quiet || git commit -m "Musinho aprendeu: novas fichinhas"
           git push

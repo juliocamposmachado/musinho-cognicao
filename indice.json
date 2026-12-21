@@ -1,0 +1,26 @@
+{
+ "atualizado_em": "2026-12-20T23:17:36-0300",
+ "fichinhas": {
+  "musica/historia-blues": {
+   "versao": 1,
+   "hash": "85fcbef1321eccf229b76f156933966aaa9d749de76d403d5db47021f994c8bd",
+   "pergunta": "historia do blues origem",
+   "resposta": "O blues é um gênero e forma musical originado por afro-americanos no extremo sul dos Estados Unidos em torno do fim do século XIX. O gênero se desenvolveu a partir de raízes das tradições musicais africanas, canções de trabalho afro-americanas, spirituals e música tradicional. O ",
+   "criado_em": "2026-12-21T02:13:55+0000"
+  },
+  "musica/historia-rock": {
+   "versao": 1,
+   "hash": "5329162af30f3901d2f6ae3110564de3d3d1854305b32da720460bc0441a7d4f",
+   "pergunta": "historia do rock and roll origem",
+   "resposta": "Rock and roll é gênero de música popular que evoluiu nos Estados Unidos durante o final da década de 1940 e início da década de 1950, com raízes nos estilos musicais como country, blues, R&B, e que rapidamente se espalhou para o resto do mundo. Em meados da década de 1960, o rock",
+   "criado_em": "2026-12-20T22:50:55-0300"
+  },
+  "radio/historia-radio-fm": {
+   "versao": 1,
+   "hash": "b8606cb4f7d505d647459ddb76871175b2796cd2818ef916599995ec05f54adb",
+   "pergunta": "historia da radio FM no Brasil",
+   "resposta": "Rádio FM consiste na utilização de radiodifusão mediante modulação em frequência (FM). Inventada em 1933 pelo engenheiro estadunidense Edwin Armstrong, a radiodifusão FM em banda larga é mundialmente utilizada por fornecer som de alta fidelidade na transmissão e recepção de rádio",
+   "criado_em": "2026-12-20T22:51:01-0300"
+  }
+ }
+}
