@@ -1,0 +1,27 @@
+{
+ "chave": "historia-radio-fm",
+ "versao": 1,
+ "hash": "b8606cb4f7d505d647459ddb76871175b2796cd2818ef916599995ec05f54adb",
+ "criado_em": "2026-12-20T22:51:01-0300",
+ "payload": {
+  "pergunta": "historia da radio FM no Brasil",
+  "fontes": [
+   {
+    "titulo": "Rádio FM",
+    "trecho": "Rádio FM consiste na utilização de radiodifusão mediante modulação em frequência (FM). Inventada em 1933 pelo engenheiro estadunidense Edwin Armstrong, a radiodifusão FM em banda larga é mundialmente utilizada por fornecer som de alta fidelidade na transmissão e recepção de rádio. Transmissão FM sup",
+    "url": "https://pt.wikipedia.org/wiki/R%C3%A1dio_FM"
+   },
+   {
+    "titulo": "89 FM A Rádio Rock",
+    "trecho": "89 FM A Rádio Rock é uma emissora de rádio brasileira, outorgada em Osasco e com sede na cidade de São Paulo, que opera em rádio FM na frequência 89,1 MHz para os ouvintes da Região Metropolitana de São Paulo. A estação é originalmente uma concessão do município de São Paulo e possui sede na Avenida",
+    "url": "https://pt.wikipedia.org/wiki/89_FM_A_R%C3%A1dio_Rock"
+   },
+   {
+    "titulo": "Mix FM",
+    "trecho": "Mix FM é uma rede de rádio brasileira fundada em 2004, a partir da Mix FM São Paulo, que está no ar desde 1995 como Rádio SP-1, passando a atuar com o atual nome em 1997. Possui afiliadas em 20 estados brasileiros: São Paulo, Amazonas, Rondônia, Pará, Piauí, Rio Grande do Norte, Paraíba, Alagoas, Ba",
+    "url": "https://pt.wikipedia.org/wiki/Mix_FM"
+   }
+  ],
+  "resposta": "Rádio FM consiste na utilização de radiodifusão mediante modulação em frequência (FM). Inventada em 1933 pelo engenheiro estadunidense Edwin Armstrong, a radiodifusão FM em banda larga é mundialmente utilizada por fornecer som de alta fidelidade na transmissão e recepção de rádio. Transmissão FM sup"
+ }
+}

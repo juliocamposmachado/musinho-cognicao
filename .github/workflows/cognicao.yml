@@ -1,0 +1,25 @@
+name: Cognicao do Musinho
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "*/30 * * * *"
+permissions:
+  contents: write
+jobs:
+  pensar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ciclo de cognicao (pastinha -> pesquisa -> JSON -> espelho)
+        run: python3 cognicao.py
+      - name: Guardar o que aprendeu
+        run: |
+          git config user.name "DJ Musinho"
+          git config user.email "musinho@radiotatuapefm.local"
+          git add pastinhas
+          git diff --cached --quiet || git commit -m "Musinho aprendeu: novas fichinhas"
+          git push

@@ -1,0 +1,27 @@
+{
+ "chave": "historia-rock",
+ "versao": 1,
+ "hash": "5329162af30f3901d2f6ae3110564de3d3d1854305b32da720460bc0441a7d4f",
+ "criado_em": "2026-12-20T22:50:55-0300",
+ "payload": {
+  "pergunta": "historia do rock and roll origem",
+  "fontes": [
+   {
+    "titulo": "Rock and roll",
+    "trecho": "Rock and roll é gênero de música popular que evoluiu nos Estados Unidos durante o final da década de 1940 e início da década de 1950, com raízes nos estilos musicais como country, blues, R&B, e que rapidamente se espalhou para o resto do mundo. Em meados da década de 1960, o rock and roll havia se d",
+    "url": "https://pt.wikipedia.org/wiki/Rock_and_roll"
+   },
+   {
+    "titulo": "Pop rock",
+    "trecho": "Pop rock é um gênero de fusão, que une elementos do rock com os da música pop. Também é caracterizado por possuí maior ênfase na composição profissional e nas artes de gravação e menos ênfase na atitude. Originado no final da década de 1940 como uma alternativa ao rock and roll normal, o pop rock fo",
+    "url": "https://pt.wikipedia.org/wiki/Pop_rock"
+   },
+   {
+    "titulo": "Rhythm and blues",
+    "trecho": "Rhythm and blues, frequentemente abreviado como R&B ou R'n'B, é um gênero de música popular que se originou nas comunidades afro-americanas na década de 1940. O termo foi originalmente usado por gravadoras para descrever gravações comercializadas predominantemente para afro-americanos, numa época em",
+    "url": "https://pt.wikipedia.org/wiki/Rhythm_and_blues"
+   }
+  ],
+  "resposta": "Rock and roll é gênero de música popular que evoluiu nos Estados Unidos durante o final da década de 1940 e início da década de 1950, com raízes nos estilos musicais como country, blues, R&B, e que rapidamente se espalhou para o resto do mundo. Em meados da década de 1960, o rock and roll havia se d"
+ }
+}

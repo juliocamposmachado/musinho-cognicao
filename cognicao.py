@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+"""Executor de cognicao do Musinho — roda no GitHub Actions (ou em qualquer lugar).
+Le a fila de perguntas (fila.json), para cada uma: procura na pastinha do assunto;
+se nao tem, pesquisa na internet, estrutura em JSON e grava (versao+hash).
+Ao final, espelha os registros novos no paste e atualiza o indice.
+Peso: este script tem poucos KB; cada registro, poucos KB. O paste nao pesa nada.
+"""
+import json, hashlib, time, urllib.request, urllib.parse, os, subprocess
+
+BASE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pastinhas")
+INDICE_URL = os.environ.get("INDICE_URL", "https://paste.rs/DNNT3")
+
+def hash_de(payload):
+    canon = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(canon.encode()).hexdigest()
+
+def buscar(assunto, chave):
+    caminho = os.path.join(BASE, assunto, chave + ".json")
+    if os.path.exists(caminho):
+        rec = json.load(open(caminho))
+        assert hash_de(rec["payload"]) == rec["hash"]
+        return rec
+    return None
+
+def pesquisar(pergunta):
+    q = urllib.parse.quote(pergunta)
+    req = urllib.request.Request(
+        f"https://pt.wikipedia.org/w/api.php?action=query&list=search&srsearch={q}&srlimit=3&format=json",
+        headers={"User-Agent": "MusinhoCognicao/1.0"})
+    dados = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+    fontes = []
+    for item in dados.get("query", {}).get("search", []):
+        titulo = item["title"]
+        req2 = urllib.request.Request(
+            "https://pt.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(titulo.replace(" ", "_")),
+            headers={"User-Agent": "MusinhoCognicao/1.0"})
+        try:
+            r = json.loads(urllib.request.urlopen(req2, timeout=20).read().decode())
+            fontes.append({"titulo": titulo, "trecho": r.get("extract", "")[:300],
+                           "url": r.get("content_urls", {}).get("desktop", {}).get("page", "")})
+        except Exception:
+            pass
+    return fontes
+
+def gravar(assunto, chave, payload):
+    os.makedirs(os.path.join(BASE, assunto), exist_ok=True)
+    caminho = os.path.join(BASE, assunto, chave + ".json")
+    versao = json.load(open(caminho))["versao"] + 1 if os.path.exists(caminho) else 1
+    rec = {"chave": chave, "versao": versao, "hash": hash_de(payload),
+           "criado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "payload": payload}
+    json.dump(rec, open(caminho, "w"), ensure_ascii=False, indent=1)
+    return rec
+
+def espelhar(rec):
+    corpo = json.dumps(rec, ensure_ascii=False).encode()
+    req = urllib.request.Request("https://paste.rs/", data=corpo, method="POST",
+                                 headers={"User-Agent": "MusinhoCognicao/1.0"})
+    return urllib.request.urlopen(req, timeout=20).read().decode().strip()
+
+def main():
+    fila = json.load(open(os.path.join(os.path.dirname(BASE), "fila.json")))
+    novos = []
+    for item in fila:
+        assunto, chave, pergunta = item["assunto"], item["chave"], item["pergunta"]
+        rec = buscar(assunto, chave)
+        if rec:
+            print(f"[memoria] {assunto}/{chave} v{rec['versao']}")
+            continue
+        fontes = pesquisar(pergunta)
+        payload = {"pergunta": pergunta, "fontes": fontes,
+                   "resposta": fontes[0]["trecho"] if fontes else "sem fonte encontrada"}
+        rec = gravar(assunto, chave, payload)
+        print(f"[aprendeu] {assunto}/{chave} v{rec['versao']}")
+        novos.append((assunto, chave, rec))
+    for assunto, chave, rec in novos:
+        try:
+            url = espelhar(rec)
+            print(f"[espelho] {assunto}/{chave} -> {url}")
+        except Exception as e:
+            print(f"[espelho falhou] {assunto}/{chave}: {e} (mae local segura)")
+    print("ciclo de cognicao concluido")
+
+if __name__ == "__main__":
+    main()
