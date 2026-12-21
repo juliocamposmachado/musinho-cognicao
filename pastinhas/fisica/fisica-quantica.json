@@ -1,0 +1,27 @@
+{
+ "chave": "fisica-quantica",
+ "versao": 1,
+ "hash": "1f1df5ae1df0f5b22ed583de3e4627fe90a40cde5d8ff8962633ec3cbac40ad7",
+ "criado_em": "2026-12-21T06:24:52+0000",
+ "payload": {
+  "pergunta": "o que e fisica quantica dualidade onda particula principio da incerteza",
+  "fontes": [
+   {
+    "titulo": "Dualidade onda-corpúsculo",
+    "trecho": "A dualidade onda partícula é o conceito da mecânica quântica de que cada partícula ou entidade quântica pode ser descrita como uma partícula ou uma onda. Expressa a incapacidade dos conceitos clássicos de \"partícula\" ou \"onda\" para descrever completamente o comportamento de objetos em escala quântic",
+    "url": "https://pt.wikipedia.org/wiki/Dualidade_onda-corp%C3%BAsculo"
+   },
+   {
+    "titulo": "Mecânica quântica",
+    "trecho": "A mecânica quântica é a teoria física que obtém sucesso no estudo dos sistemas físicos cujas dimensões são próximas ou abaixo da escala atômica, tais como moléculas, átomos, elétrons, prótons e outras partículas subatômicas, muito embora também possa descrever fenômenos macroscópicos em diversos cas",
+    "url": "https://pt.wikipedia.org/wiki/Mec%C3%A2nica_qu%C3%A2ntica"
+   },
+   {
+    "titulo": "Física de partículas",
+    "trecho": "A física de partículas é um ramo da Física que estuda os constituintes elementares da matéria e radiação, assim como a interação entre elas e suas aplicações. É também chamada de física de altas energias, porque muitas partículas elementares só podem ser detectadas experimentalmente em altas energia",
+    "url": "https://pt.wikipedia.org/wiki/F%C3%ADsica_de_part%C3%ADculas"
+   }
+  ],
+  "resposta": "A dualidade onda partícula é o conceito da mecânica quântica de que cada partícula ou entidade quântica pode ser descrita como uma partícula ou uma onda. Expressa a incapacidade dos conceitos clássicos de \"partícula\" ou \"onda\" para descrever completamente o comportamento de objetos em escala quântic"
+ }
+}

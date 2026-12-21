@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T02:51:49+0000",
+ "atualizado_em": "2026-12-21T06:24:54+0000",
  "fichinhas": {
   "conhecimento-geral/capital-mongolia": {
    "versao": 1,
@@ -7,6 +7,34 @@
    "pergunta": "qual e a capital da Mongolia",
    "resposta": "Ulã Bator ou Ulan Bator é a capital e a cidade mais populosa da Mongólia. Sua população era de 1.796.045 habitantes em 2025. É a capital nacional mais fria do mundo, considerada a temperatura média anual. O município situa-se na região centro-norte da Mongólia, a aproximadamente ",
    "criado_em": "2026-12-21T02:51:49+0000"
+  },
+  "fisica/fisica-quantica": {
+   "versao": 1,
+   "hash": "1f1df5ae1df0f5b22ed583de3e4627fe90a40cde5d8ff8962633ec3cbac40ad7",
+   "pergunta": "o que e fisica quantica dualidade onda particula principio da incerteza",
+   "resposta": "A dualidade onda partícula é o conceito da mecânica quântica de que cada partícula ou entidade quântica pode ser descrita como uma partícula ou uma onda. Expressa a incapacidade dos conceitos clássicos de \"partícula\" ou \"onda\" para descrever completamente o comportamento de objet",
+   "criado_em": "2026-12-21T06:24:52+0000"
+  },
+  "fisica/fundamentos-fisica": {
+   "versao": 1,
+   "hash": "9663659d0083cbbea8d52c6b6dcf438170968cb73e4682027454e32796dc4510",
+   "pergunta": "o que e fisica classica leis de Newton energia e movimento",
+   "resposta": "As leis de Newton, também chamadas leis do movimento de Newton, são três leis físicas que descrevem a relação entre o movimento de um objeto e as forças que atuam sobre ele. Essas leis constituem a base da mecânica newtoniana e, em sua apresentação usual para partículas em refere",
+   "criado_em": "2026-12-21T06:24:52+0000"
+  },
+  "fisica/relatividade": {
+   "versao": 1,
+   "hash": "1ca90d3ca0f4981c7e19fd0df6df72104d81c4910d96e9d283267e9c9d53fb80",
+   "pergunta": "teoria da relatividade de Einstein relatividade restrita e geral",
+   "resposta": "Relatividade geral, também conhecida como teoria da relatividade geral, é uma teoria geométrica da gravitação publicada por Albert Einstein em 1915 e a descrição atual da gravitação na física moderna. É um conjunto de hipóteses que generaliza a relatividade especial e a lei da gr",
+   "criado_em": "2026-12-21T06:24:53+0000"
+  },
+  "fisica/tunelamento-quantico": {
+   "versao": 1,
+   "hash": "cafa5f499b4ed43c1cdf0d42ef082de605f670463e658a0668d1244850153cf3",
+   "pergunta": "o que e tunelamento quantico como funciona e onde e usado",
+   "resposta": "Um computador quântico é um computador real ou teórico que explora fenômenos quânticos como sobreposição e entrelaçamento de maneira essencial. Acredita-se amplamente que um computador quântico poderia realizar alguns cálculos exponencialmente mais rápido do que qualquer computad",
+   "criado_em": "2026-12-21T06:24:52+0000"
   },
   "musica/historia-blues": {
    "versao": 1,

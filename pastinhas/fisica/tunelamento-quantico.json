@@ -1,0 +1,27 @@
+{
+ "chave": "tunelamento-quantico",
+ "versao": 1,
+ "hash": "cafa5f499b4ed43c1cdf0d42ef082de605f670463e658a0668d1244850153cf3",
+ "criado_em": "2026-12-21T06:24:52+0000",
+ "payload": {
+  "pergunta": "o que e tunelamento quantico como funciona e onde e usado",
+  "fontes": [
+   {
+    "titulo": "Computação quântica",
+    "trecho": "Um computador quântico é um computador real ou teórico que explora fenômenos quânticos como sobreposição e entrelaçamento de maneira essencial. Acredita-se amplamente que um computador quântico poderia realizar alguns cálculos exponencialmente mais rápido do que qualquer computador clássico. Por exe",
+    "url": "https://pt.wikipedia.org/wiki/Computa%C3%A7%C3%A3o_qu%C3%A2ntica"
+   },
+   {
+    "titulo": "Sensor quântico",
+    "trecho": "Um sensor quântico é um dispositivo que utiliza correlações quânticas para obter uma resolução melhor do que o que poderia ser alcançado pelos sistemas clássicos. Entretanto, quaisquer sensores que medem a densidade do fluxo de fótons fotossintéticos (PPFD) são freqüentemente chamados de sensores qu",
+    "url": "https://pt.wikipedia.org/wiki/Sensor_qu%C3%A2ntico"
+   },
+   {
+    "titulo": "Computação quântica supercondutora",
+    "trecho": "A computação quântica supercondutora é um ramo da computação quântica e da física do estado sólido que implementa circuitos eletrônicos supercondutores como qubits em um processador quântico. Esses dispositivos são tipicamente circuitos eletrônicos de frequência de micro-ondas que contêm junções Jos",
+    "url": "https://pt.wikipedia.org/wiki/Computa%C3%A7%C3%A3o_qu%C3%A2ntica_supercondutora"
+   }
+  ],
+  "resposta": "Um computador quântico é um computador real ou teórico que explora fenômenos quânticos como sobreposição e entrelaçamento de maneira essencial. Acredita-se amplamente que um computador quântico poderia realizar alguns cálculos exponencialmente mais rápido do que qualquer computador clássico. Por exe"
+ }
+}

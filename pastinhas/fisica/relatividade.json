@@ -1,0 +1,17 @@
+{
+ "chave": "relatividade",
+ "versao": 1,
+ "hash": "1ca90d3ca0f4981c7e19fd0df6df72104d81c4910d96e9d283267e9c9d53fb80",
+ "criado_em": "2026-12-21T06:24:53+0000",
+ "payload": {
+  "pergunta": "teoria da relatividade de Einstein relatividade restrita e geral",
+  "fontes": [
+   {
+    "titulo": "Relatividade geral",
+    "trecho": "Relatividade geral, também conhecida como teoria da relatividade geral, é uma teoria geométrica da gravitação publicada por Albert Einstein em 1915 e a descrição atual da gravitação na física moderna. É um conjunto de hipóteses que generaliza a relatividade especial e a lei da gravitação universal d",
+    "url": "https://pt.wikipedia.org/wiki/Relatividade_geral"
+   }
+  ],
+  "resposta": "Relatividade geral, também conhecida como teoria da relatividade geral, é uma teoria geométrica da gravitação publicada por Albert Einstein em 1915 e a descrição atual da gravitação na física moderna. É um conjunto de hipóteses que generaliza a relatividade especial e a lei da gravitação universal d"
+ }
+}

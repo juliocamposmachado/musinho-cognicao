@@ -1,0 +1,27 @@
+{
+ "chave": "fundamentos-fisica",
+ "versao": 1,
+ "hash": "9663659d0083cbbea8d52c6b6dcf438170968cb73e4682027454e32796dc4510",
+ "criado_em": "2026-12-21T06:24:52+0000",
+ "payload": {
+  "pergunta": "o que e fisica classica leis de Newton energia e movimento",
+  "fontes": [
+   {
+    "titulo": "Leis de Newton",
+    "trecho": "As leis de Newton, também chamadas leis do movimento de Newton, são três leis físicas que descrevem a relação entre o movimento de um objeto e as forças que atuam sobre ele. Essas leis constituem a base da mecânica newtoniana e, em sua apresentação usual para partículas em referenciais inerciais, po",
+    "url": "https://pt.wikipedia.org/wiki/Leis_de_Newton"
+   },
+   {
+    "titulo": "Leis de Kepler",
+    "trecho": "As leis de Kepler são as três leis do movimento planetário definidas por Johannes Kepler, um matemático e astrônomo alemão. Essas leis foram a principal contribuição de Kepler à mecânica celeste.",
+    "url": "https://pt.wikipedia.org/wiki/Leis_de_Kepler"
+   },
+   {
+    "titulo": "Física",
+    "trecho": "Física é a ciência que estuda a natureza e analisa as relações e propriedades dos seus fenômenos, além de descrever e explicar a maior parte das consequências deles. Busca a compreensão científica dos comportamentos naturais e gerais do mundo em nosso entorno, desde as partículas elementares até o u",
+    "url": "https://pt.wikipedia.org/wiki/F%C3%ADsica"
+   }
+  ],
+  "resposta": "As leis de Newton, também chamadas leis do movimento de Newton, são três leis físicas que descrevem a relação entre o movimento de um objeto e as forças que atuam sobre ele. Essas leis constituem a base da mecânica newtoniana e, em sua apresentação usual para partículas em referenciais inerciais, po"
+ }
+}
