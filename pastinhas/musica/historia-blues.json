@@ -1,0 +1,27 @@
+{
+ "chave": "historia-blues",
+ "versao": 1,
+ "hash": "85fcbef1321eccf229b76f156933966aaa9d749de76d403d5db47021f994c8bd",
+ "criado_em": "2026-12-21T02:13:55+0000",
+ "payload": {
+  "pergunta": "historia do blues origem",
+  "fontes": [
+   {
+    "titulo": "Blues",
+    "trecho": "O blues é um gênero e forma musical originado por afro-americanos no extremo sul dos Estados Unidos em torno do fim do século XIX. O gênero se desenvolveu a partir de raízes das tradições musicais africanas, canções de trabalho afro-americanas, spirituals e música tradicional. O blues incorporou spi",
+    "url": "https://pt.wikipedia.org/wiki/Blues"
+   },
+   {
+    "titulo": "The Blues Brothers",
+    "trecho": "The Blues Brothers é uma banda de rhythm and blues norte-americana fundada pelos comediantes Dan Aykroyd e John Belushi em 1978 como parte de um quadro musical no programa Saturday Night Live. Belushi e Aykroyd, respectivamente, Jake e Elwood Blues, eram os vocalistas da banda, que era completa por ",
+    "url": "https://pt.wikipedia.org/wiki/The_Blues_Brothers"
+   },
+   {
+    "titulo": "Blues elétrico",
+    "trecho": "O blues elétrico é um tipo de blues distinguida pelo uso da amplificação, guitarra elétrica, baixo, bateria e, frequentemente, Harmônica. Iniciado na década de 1930, ele emergiu como um gênero propriamente dito em Chicago na década seguinte. Foi desenvolvido em muitas áreas dos Estados Unidos lidera",
+    "url": "https://pt.wikipedia.org/wiki/Blues_el%C3%A9trico"
+   }
+  ],
+  "resposta": "O blues é um gênero e forma musical originado por afro-americanos no extremo sul dos Estados Unidos em torno do fim do século XIX. O gênero se desenvolveu a partir de raízes das tradições musicais africanas, canções de trabalho afro-americanas, spirituals e música tradicional. O blues incorporou spi"
+ }
+}
