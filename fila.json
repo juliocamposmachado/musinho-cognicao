@@ -18,5 +18,30 @@
   "assunto": "conhecimento-geral",
   "chave": "capital-mongolia",
   "pergunta": "qual e a capital da Mongolia"
+ },
+ {
+  "assunto": "fisica",
+  "chave": "fundamentos-fisica",
+  "pergunta": "o que e fisica classica leis de Newton energia e movimento"
+ },
+ {
+  "assunto": "fisica",
+  "chave": "fisica-quantica",
+  "pergunta": "o que e fisica quantica dualidade onda particula principio da incerteza"
+ },
+ {
+  "assunto": "fisica",
+  "chave": "tunelamento-quantico",
+  "pergunta": "o que e tunelamento quantico como funciona e onde e usado"
+ },
+ {
+  "assunto": "fisica",
+  "chave": "relatividade",
+  "pergunta": "teoria da relatividade de Einstein relatividade restrita e geral"
+ },
+ {
+  "assunto": "fisica",
+  "chave": "termodinamica",
+  "pergunta": "leis da termodinamica entropia calor e energia"
  }
 ]
