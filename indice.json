@@ -1,6 +1,13 @@
 {
- "atualizado_em": "2026-12-20T23:17:36-0300",
+ "atualizado_em": "2026-12-21T02:51:49+0000",
  "fichinhas": {
+  "conhecimento-geral/capital-mongolia": {
+   "versao": 1,
+   "hash": "3f975067468909028098ac9e00698a104d28a5186b0b3d055dc902b58cc98dd1",
+   "pergunta": "qual e a capital da Mongolia",
+   "resposta": "Ulã Bator ou Ulan Bator é a capital e a cidade mais populosa da Mongólia. Sua população era de 1.796.045 habitantes em 2025. É a capital nacional mais fria do mundo, considerada a temperatura média anual. O município situa-se na região centro-norte da Mongólia, a aproximadamente ",
+   "criado_em": "2026-12-21T02:51:49+0000"
+  },
   "musica/historia-blues": {
    "versao": 1,
    "hash": "85fcbef1321eccf229b76f156933966aaa9d749de76d403d5db47021f994c8bd",

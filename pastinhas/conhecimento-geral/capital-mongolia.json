@@ -1,0 +1,27 @@
+{
+ "chave": "capital-mongolia",
+ "versao": 1,
+ "hash": "3f975067468909028098ac9e00698a104d28a5186b0b3d055dc902b58cc98dd1",
+ "criado_em": "2026-12-21T02:51:49+0000",
+ "payload": {
+  "pergunta": "qual e a capital da Mongolia",
+  "fontes": [
+   {
+    "titulo": "Ulã Bator",
+    "trecho": "Ulã Bator ou Ulan Bator é a capital e a cidade mais populosa da Mongólia. Sua população era de 1.796.045 habitantes em 2025. É a capital nacional mais fria do mundo, considerada a temperatura média anual. O município situa-se na região centro-norte da Mongólia, a aproximadamente 1.300 metros de alti",
+    "url": "https://pt.wikipedia.org/wiki/Ul%C3%A3_Bator"
+   },
+   {
+    "titulo": "Mongólia",
+    "trecho": "Mongólia é um país sem litoral da Ásia Oriental. Faz fronteira com a Rússia ao norte e com a China ao sul, e ocupa 1.564.116 km², sendo o 18.º maior país do mundo, o segundo maior país sem litoral depois do Cazaquistão e o maior país sem litoral que não faz fronteira com um mar interior. Com 3,5 mil",
+    "url": "https://pt.wikipedia.org/wiki/Mong%C3%B3lia"
+   },
+   {
+    "titulo": "República Popular da Mongólia",
+    "trecho": "A Mongólia, também conhecida como Mongólia Exterior, oficialmente a República Popular da Mongólia foi um Estado socialista na Ásia Central, que existiu entre 1924 a 1992, dando lugar ao atual estado da Mongólia, em 1992. Foi governado pelo Partido Revolucionário do Povo da Mongólia e manteve vínculo",
+    "url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Popular_da_Mong%C3%B3lia"
+   }
+  ],
+  "resposta": "Ulã Bator ou Ulan Bator é a capital e a cidade mais populosa da Mongólia. Sua população era de 1.796.045 habitantes em 2025. É a capital nacional mais fria do mundo, considerada a temperatura média anual. O município situa-se na região centro-norte da Mongólia, a aproximadamente 1.300 metros de alti"
+ }
+}
