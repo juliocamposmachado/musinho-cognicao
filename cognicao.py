@@ -26,8 +26,17 @@ def pesquisar(pergunta):
     q = urllib.parse.quote(pergunta)
     req = urllib.request.Request(
         f"https://pt.wikipedia.org/w/api.php?action=query&list=search&srsearch={q}&srlimit=3&format=json",
-        headers={"User-Agent": "MusinhoCognicao/1.0"})
-    dados = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+        headers={"User-Agent": "MusinhoCognicao/1.0 (radio tatuape fm; contato radiotatuapefm@gmail.com)"})
+    dados = None
+    for tentativa in range(3):
+        try:
+            dados = json.loads(urllib.request.urlopen(req, timeout=20).read().decode())
+            break
+        except Exception as e:
+            print(f"[pesquisa] tentativa {tentativa+1} falhou: {e}")
+            time.sleep(5 * (tentativa + 1))
+    if dados is None:
+        return []
     fontes = []
     for item in dados.get("query", {}).get("search", []):
         titulo = item["title"]
@@ -87,9 +96,16 @@ def main():
         if rec:
             print(f"[memoria] {assunto}/{chave} v{rec['versao']}")
             continue
-        fontes = pesquisar(pergunta)
+        try:
+            fontes = pesquisar(pergunta)
+        except Exception as e:
+            print(f"[pesquisa falhou] {assunto}/{chave}: {e} (fica para o proximo ciclo)")
+            continue
+        if not fontes:
+            print(f"[sem fonte] {assunto}/{chave} (fica para o proximo ciclo)")
+            continue
         payload = {"pergunta": pergunta, "fontes": fontes,
-                   "resposta": fontes[0]["trecho"] if fontes else "sem fonte encontrada"}
+                   "resposta": fontes[0]["trecho"]}
         rec = gravar(assunto, chave, payload)
         print(f"[aprendeu] {assunto}/{chave} v{rec['versao']}")
         novos.append((assunto, chave, rec))
